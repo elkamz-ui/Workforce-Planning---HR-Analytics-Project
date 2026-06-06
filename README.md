@@ -12,7 +12,7 @@ The project demonstrates end-to-end business intelligence workflow from data cle
 
 ## Dashboard Preview
 
-![alt text](/images/HR%20Analytics%20Dashboard.png)
+![alt text](/Images/HR%20Analytics%20Dashboard.png)
 
 ---
 
@@ -268,31 +268,31 @@ Workforce-Planning-HR-Analytics-Dashboard/
 
 ## Dashboard Sheet
 
-![alt text](/images/HR%20Analytics%20Dashboard.png)
+![alt text](/Images/HR%20Analytics%20Dashboard.png)
 
 ---
 
 ## Raw Data Sheet
 
-![alt text](/images/Raw%20HR%20Data.png)
+![alt text](/Images/Raw%20HR%20Data.png)
 
 ---
 
 ## Cleaned Data Sheet
 
-![alt text](/images/Cleaned%20HR%20Data.png)
+![alt text](/Images/Cleaned%20HR%20Data.png)
 
 ---
 
 ## KPI Sheet
 
-![alt text](/images/HR%20KPI's.png)
+![alt text](/Images/HR%20KPI's.png)
 
 ---
 
 ## Pivot Tables Sheet
 
-![alt text](/images/HR%20Pivot%20tables.png)
+![alt text](/Images/HR%20Pivot%20tables.png)
 
 ---
 
